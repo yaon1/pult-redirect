@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://gibson-current-groove-flags.trycloudflare.com
