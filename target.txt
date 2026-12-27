@@ -1,1 +1,1 @@
-https://hotel-raid-option-mathematical.trycloudflare.com
+https://api.trycloudflare.com
